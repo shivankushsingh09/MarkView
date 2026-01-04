@@ -1,0 +1,50 @@
+
+body {
+	background-color: #f8f9fa;
+}
+
+.preview {
+	min-height: 350px;
+	max-height: 600px;
+	overflow-y: auto;
+	background: #fff;
+	font-size: 1rem;
+}
+
+/* Style rendered markdown */
+.preview h1, .preview h2, .preview h3, .preview h4, .preview h5, .preview h6 {
+	margin-top: 1.2em;
+	margin-bottom: 0.5em;
+	font-weight: 600;
+}
+.preview p {
+	margin-bottom: 1em;
+}
+.preview ul, .preview ol {
+	margin-bottom: 1em;
+	padding-left: 2em;
+}
+.preview code {
+	background: #f1f1f1;
+	padding: 2px 6px;
+	border-radius: 4px;
+	font-size: 0.95em;
+}
+.preview pre {
+	background: #272822;
+	color: #f8f8f2;
+	padding: 1em;
+	border-radius: 6px;
+	overflow-x: auto;
+}
+.preview blockquote {
+	border-left: 4px solid #007bff;
+	padding-left: 1em;
+	color: #555;
+	background: #f6f6f6;
+	margin: 1em 0;
+}
+.navbar-brand {
+	font-weight: bold;
+	font-size: 1.3rem;
+}
